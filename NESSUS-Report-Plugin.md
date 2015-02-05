@@ -6,7 +6,6 @@ Este plugin permite importar los scannings realizados por la herramienta Tenable
 Tomamos el Scan de Nessus que queremos importar a Faraday y lo exportamos en formato XML a nuestro path de Faraday
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_nessus_plugin1.png)
-![Nessus Report](https://raw.github.com/wiki/tartamar/faraday/images/faraday_nessus_plugin1.png)
 
 Para dejar el reporte en nuestro path de Faraday se debe copiar el archivo descardado al siguiente PATH
 
