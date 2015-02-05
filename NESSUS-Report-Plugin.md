@@ -9,7 +9,7 @@ Tomamos el Scan de Nessus que queremos importar a Faraday y lo exportamos en for
 
 Para dejar el reporte en nuestro path de Faraday se debe copiar el archivo descardado al siguiente PATH
 
-_HOME/.faraday/report/myworkspace/_
+`mv $HOME/Downloads/report.nessus $HOME/.faraday/report/myworkspace/report.nessus`
 
 Faraday procesara el output y cargara las vulnerabilidades dentro del Workspace de Faraday
 
