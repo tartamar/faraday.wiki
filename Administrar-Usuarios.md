@@ -2,6 +2,8 @@
 
 Durante la [configuración inicial](https://github.com/tartamar/faraday/wiki/Configuraci%C3%B3n-Inicial-(Server)), se crea un usuario administrador. Utilizando las credenciales especificadas durante la configuración, desde un navegador inicie sesión en la GUI de Faraday. Una vez obtenida la autenticación, haga clic en el icono “Users” ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_users_icono.png)
 
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_users_login.png)
+
 Los usuarios pueden visualizarse mediante una lista permitiendo crear, editar o eliminar.
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_users_list.png)
