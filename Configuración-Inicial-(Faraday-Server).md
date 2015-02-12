@@ -9,8 +9,8 @@ Faraday Server esta destinado a gestionar las Bases de Datos de CouchDB permitie
 
 `distribute==0.7.3`<br>
 `python-docx==0.7.6`<br>
-`six==1.9.0`
-`matplotlib==1.4.2`
+`six==1.9.0`<br>
+`matplotlib==1.4.2`<br>
 
 # Configuración inicial
 
