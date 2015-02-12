@@ -7,7 +7,7 @@ Las etiquetas son asignadas al workspace de trabajo permitiendo de esta manera o
 
 # Como etiquetar vulnerabilidades
 
-Utilizando las credenciales especificadas durante la configuración, desde un navegador inicie sesión en la GUI de Faraday. Una vez obtenida la autenticación, haga clic en el icono “Status Report” ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_icono.png)
+Utilizando las credenciales especificadas durante la configuración, desde un navegador inicie sesión en la [GUI de Faraday](https://github.com/tartamar/faraday/wiki/Web-UI). Una vez obtenida la autenticación, haga clic en el icono “Status Report” ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_icono.png)
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_list.png)
 
