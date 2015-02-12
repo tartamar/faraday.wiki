@@ -26,6 +26,8 @@ Desde la ventana de users hacer click en **New** y completar
 
 Desde la ventana de users, seleccionar el usuario y hacer click en **Edit**
 
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_users_prevedit.png)
+
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_users_edit.png)
 
 # Eliminar Usuarios
