@@ -8,11 +8,8 @@ Faraday Server esta destinado a gestionar las Bases de Datos de CouchDB permitie
 `/faraday# cat requirements_server.txt`
 
 `distribute==0.7.3`
-
 `python-docx==0.7.6`
-
 `six==1.9.0`
-
 `matplotlib==1.4.2`
 
 # Configuración inicial
