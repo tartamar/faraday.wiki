@@ -4,7 +4,7 @@ Faraday Server esta destinado a gestionar las Bases de Datos de CouchDB permitie
 
 # Requisitos
 
-`# cd faraday`
+`# cd faraday`<br>
 `/faraday# cat requirements_server.txt`
 
 `distribute==0.7.3`<br>
