@@ -1,7 +1,7 @@
 # Intro
 
 Las etiquetas te permiten organizar tus vulnerabilidades por las categorías que tú elijas: ambiente, estado, tecnología, lenguaje, departamentos, proyectos, etc. 
-Los equipos de trabajo pueden visualizar las vulnerabilidades etiquetas permitiendo organizar el trabajo de una evaluación de seguridad.
+Los equipos de trabajo pueden visualizar las vulnerabilidades etiquetadas y así organizar el trabajo de una evaluación de seguridad.
 
 Las etiquetas son asignadas al workspace de trabajo permitiendo de esta manera organizar que etiquetas utilizar en cada proyecto.
 
@@ -11,21 +11,21 @@ Utilizando las credenciales especificadas durante la configuración, desde un na
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_list.png)
 
-Seleccione las vulnerabilidades que desea etiqeutar (por ejemplo en este caso vamos a etiquetar aquellas que correspondan al protocolo SSLt
+Seleccione las vulnerabilidades que desea etiquetar (por ejemplo en este aquellas que correspondan al protocolo SSL).
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_listselected.png)
 
 Luego de seleccionar las vulnerabilidades haga click en el boton "Tags"
 
-![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_add.png)
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_tagsadd.png)
 
-Cree la etuiqueta que usted desea (en nuestro caso SSL) y haga click en OK
+Cree la etiqueta que usted desea (en nuestro caso SSL) y haga click en OK
 
-![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_added.png)
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_tagsadded.png)
 
 
 # Buscar vulnerabilidades etiquetadas
 
-Desde el Status Report podra filtrar los datos utilizando las etiquetas definidas.
+Desde el Status Report podrá filtrar los datos utilizando las etiquetas definidas.
 
-![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_search.png)
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_statusreport_tagssearch.png)
