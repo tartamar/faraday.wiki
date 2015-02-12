@@ -5,7 +5,8 @@ Faraday has 3 different ways to interact with information:
 
 #GUI QT:
 
-Faraday main window is simple:  
+Faraday main window is simple:
+
 ![](https://raw.github.com/wiki/infobyte/faraday/images/Faraday-Mainwindow.png)
 
 Structured in panes: Main Console, HostTree, Log Console, Item Info & Editing panes.
@@ -15,6 +16,8 @@ Structured in panes: Main Console, HostTree, Log Console, Item Info & Editing pa
 If you can run Faraday QT with credentials add a login option:
 
 `#./faraday.sh --login`
+
+![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_guiqt_login.png)
 
 Every command that you execute is intercepted and a handler is invoked in order to transparently import the newly generated information by the tool in the context of the pentest like ip addresses, hostnames, services, vulnerabilities, websites, notes, etc.
 
