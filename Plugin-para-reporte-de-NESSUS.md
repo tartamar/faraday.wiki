@@ -7,7 +7,7 @@ Tomamos el Scan de Nessus que queremos importar a Faraday y lo exportamos en for
 
 ![](https://raw.github.com/wiki/tartamar/faraday/images/faraday_nessus_plugin1.png)
 
-Para dejar el reporte en nuestro path de Faraday se debe copiar el archivo descardado al siguiente PATH
+Para dejar el reporte en nuestro path de Faraday se debe copiar el archivo descargado al siguiente PATH
 
 `mv $HOME/Downloads/report.nessus $HOME/.faraday/report/myworkspace/report.nessus`
 
