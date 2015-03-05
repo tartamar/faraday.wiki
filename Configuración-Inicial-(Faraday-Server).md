@@ -41,7 +41,7 @@ Para iniciar el Setup inicial es necesario correr el ejecutable **./setup_server
 
 # Restaurar el usuario administrador de Couchdb
 
-Es posible restaurar los usuarios de la dase de datos utilizando el siguiente script:
+Es posible restaurar los usuarios de la base de datos utilizando el siguiente script:
 
 `/faraday# ./reset_admin_couchdb.sh`
 
