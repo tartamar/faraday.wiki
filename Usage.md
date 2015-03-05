@@ -13,7 +13,7 @@ Structured in panes: Main Console, HostTree, Log Console, Item Info & Editing pa
 
 ## GUI QT with authentication
 
-If you can run Faraday QT with credentials add a login option:
+If yoa are able to run Faraday QT with credentials add a login option:
 
 `#./faraday.sh --login`
 
