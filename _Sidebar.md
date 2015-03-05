@@ -1,11 +1,16 @@
 * [[Installation]]
 * [[Usage]]
  * [[Web UI]]
+ * [[Uso de Etiquetas]]
+ * [[Administrar Usuarios]]
+ * [[Administrar Workspaces]]
+ * [[Chat y Comunicacion]]
 * [[Demos]]
 * **Configuration**
  * [[CouchDB]]
     * [[Couchdb SSL]]
     * [[Couchdb Authentication]]
+ * [[Configuración Inicial (Faraday Server)]]
 * [[Architecture]]
   * **Plugins**
      * [[Plugin List]]
@@ -13,6 +18,7 @@
      * [[Burp Proxy Extender Plugin]]
      * [[BeEF configuration]]
      * [[evilgrade configuration]]
+     * [[Plugin para reporte de Nessus]]
 * [[Community]]
 * **Development**
  * [[Basic Plugin Development]]
